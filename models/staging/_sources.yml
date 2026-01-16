@@ -1,0 +1,15 @@
+sources:
+  - name: raw_sources
+    database: TEST_DB
+    schema: ASSESSMENT
+    tags: ['raw']
+    description: >
+      Customers and pizza_sales raw sources for Gino's Pizzaria on Snowflake.
+    tables:
+      - name: CUSTOMERS
+        description: >
+          Customers source table with detailed information about every customer.
+
+      - name: PIZZA_SALES
+        description: >
+          Main orders table with order_id and order_detail_id.

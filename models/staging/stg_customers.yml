@@ -1,0 +1,35 @@
+models:
+  - name: stg_customers
+    description: >
+      Minimal transformation step of the customers table. Focused only on casting data types, renaming and re-organizing columns.
+    columns:
+      - name: customer_id
+        description: >
+          Unique identifier of the customer.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: first_name
+        description: >
+          xxxxxxx
+
+      - name: last_name
+        description: >
+          xxxxxxx
+
+      - name: name_suffix
+        description: >
+          xxxxxxx
+
+      - name: gender
+        description: >
+          xxxxxxx
+
+      - name: birth_date
+        description: >
+          xxxxxxx
+
+      - name: uploaded_at
+        description: >
+          xxxxxxx

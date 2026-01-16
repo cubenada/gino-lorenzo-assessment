@@ -1,0 +1,63 @@
+models:
+  - name: stg_pizza_sales
+    description: >
+      Minimal transformation step of the sales table. Focused only on casting data types, renaming and re-organizing columns.
+    columns:
+      - name: order_detail_id
+        description: >
+          Unique identifier of the order.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: order_id
+        description: >
+          xxxxxxx
+
+      - name: customer_id
+        description: >
+          xxxxxxx
+
+      - name: pizza_id
+        description: >
+          xxxxxxx
+
+      - name: pizza_category
+        description: >
+          xxxxxxx
+
+      - name: pizza_name
+        description: >
+          xxxxxxx
+
+      - name: pizza_size
+        description: >
+          xxxxxxx
+
+      - name: pizza_ingredients
+        description: >
+          xxxxxxx
+
+      - name: quantity
+        description: >
+          xxxxxxx
+
+      - name: unit_price
+        description: >
+          xxxxxxx
+
+      - name: total_price
+        description: >
+          xxxxxxx
+
+      - name: order_date
+        description: >
+          xxxxxxx
+
+      - name: order_time
+        description: >
+          xxxxxxx
+
+      - name: uploaded_at
+        description: >
+          xxxxxxx

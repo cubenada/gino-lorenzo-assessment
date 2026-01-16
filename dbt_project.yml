@@ -1,0 +1,22 @@
+name: 'lorenzo_pizza_assessment'
+version: '1.0.0'
+
+profile: 'lorenzo_pizza_assessment'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  lorenzo_pizza_assessment:
+    staging:
+      +materialized: ephemeral
+    marts:
+      +materialized: table
