@@ -54,6 +54,26 @@ models:
         description: >
           xxxxxxx
 
+      - name: customer_age
+        description: >
+          xxxxxxx
+
+      - name: customer_birth_date
+        description: >
+          xxxxxxx
+
+      - name: full_name
+        description: >
+          xxxxxxx
+
+      - name: gender
+        description: >
+          xxxxxxx
+
+      - name: name_suffix
+        description: >
+          xxxxxxx
+
       - name: total_price
         description: >
           xxxxxxx

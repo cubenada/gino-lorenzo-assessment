@@ -26,12 +26,13 @@ with
             , customers.full_name
             , customers.gender
             , customers.name_suffix
-            , customers.birth_date
+            , date_part('year', current_date) - date_part('year', customers.birth_date) as customer_age
             -- VALUES
             , sales.quantity
             , sales.unit_price
             , sales.total_price
             -- DATES
+            , customers.birth_date as customer_birth_date
             , sales.order_date
             , sales.order_time
             , sales.uploaded_at

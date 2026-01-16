@@ -11,12 +11,3 @@ lorenzo_pizza_assessment:
       warehouse: "LORENZO_WH"
       schema: "LORENZO"
       threads: 4
-      # type: snowflake
-      # account: "{{ env_var('DEV_SNOWFLAKE_ACCOUNT') }}"
-      # user: "{{ env_var('DEV_SNOWFLAKE_USER') }}"
-      # password: "{{ env_var('DEV_SNOWFLAKE_PASSWORD') }}"
-      # role: "{{ env_var('DEV_SNOWFLAKE_ROLE') }}"
-      # database: "{{ env_var('DEV_SNOWFLAKE_DATABASE') }}"
-      # warehouse: "{{ env_var('DEV_SNOWFLAKE_WAREHOUSE') }}"
-      # schema: "{{ env_var('DEV_SCHEMA_NAME') }}"
-      # threads: 4
